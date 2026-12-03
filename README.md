@@ -33,6 +33,10 @@ Arch-based Distros:
 ```bash
 pacman -S gcc cmake sdl2 boost physfs
 ```
+openSUSE-based Distros:
+```bash
+zypper install gcc-c++ cmake SDL2-devel boost-devel libphysfs-devel
+```
 2. Compile:
 ```bash
 cmake .
